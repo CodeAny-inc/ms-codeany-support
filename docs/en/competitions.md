@@ -1,35 +1,53 @@
-# Joining the Competition
+# Competitions
 
-To access the competition platform on CodeAny, users can navigate to the competitions page through [this link](https://codeany.org/en/competitions/) or directly if they have the competition link. Upon reaching the competition page, users must click on the "Register" button to join the competition.
+## Register
 
-![reg](https://i.ibb.co/Gk4kN3D/reg-en.png)
+Open the event from [Competitions](https://codeany.org/en/competitions/) or use the organizer’s direct link. Check the start time and its time zone, the duration, and the scoring format.
 
-# Participation
+On the event’s **Overview** tab, select **Sign in**. If you don’t have an account, use [Create an account](https://codeany.org/en/users/register). Return to the event and select **Register** if registration is required. Signing in, registering, and starting the contest are separate steps.
 
-After registering, participants must wait until the competition begins. There are two possibilities for the start of the competition:
+<img src="/assets/competition-guide/en/register.jpg" alt="Competition Overview with the Register button" loading="lazy" style="max-width:100%;height:auto;">
 
-1. **Simultaneous Start:** Everyone begins their participation in the competition at the same time.
-2. **Open Interval:** The competition is open for several days or hours, during which users can start their participation at any suitable time. However, if a user starts less than x hours before the competition ends, where x is the participation length, the competition will be closed for everyone simultaneously.
+## Start and submit
 
-The **format** of competition always announced **before the competition**!
+Some contests start for everyone at a fixed time. Others let you start within a time window. Check the event’s rules for your time limit and the latest possible finish.
+
+1. When participation opens, use the event’s start or participation control.
+2. Choose a problem and read its statement, limits, and examples.
+3. Select an allowed language in the editor toolbar and write your solution.
+4. Use **Run** to try inputs if that control is available. Use **Submit** to send your solution to the judge for a score. Running code is not a scored submission.
+5. Check your submission history for the verdict and, where shown, the score and test details. Pending or judging means the result is not ready yet.
+
+<img src="/assets/competition-guide/en/language.jpg" alt="Programming language control in the public workspace demo" loading="lazy" style="max-width:100%;height:auto;">
+
+<img src="/assets/competition-guide/en/submit.jpg" alt="Submit confirmation in the public workspace demo" loading="lazy" style="max-width:100%;height:auto;">
+
+<img src="/assets/competition-guide/en/verdict.jpg" alt="Accepted verdict in the public workspace demo" loading="lazy" style="max-width:100%;height:auto;">
+
+## Watch the walkthrough
+
+The registration screenshot shows a real event. The editor and results use the public CodeAny demo, which replays a sample submission instead of judging edited code.
+
+<video controls playsinline preload="metadata" style="max-width:100%;height:auto;" poster="/assets/competition-guide/en/register.jpg" aria-label="Watch the walkthrough">
+  <source src="/assets/competition-guide/en/walkthrough.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/competition-guide/en/walkthrough.vtt" srclang="en" label="English">
+</video>
+
+[Download the English walkthrough (MP4)](/assets/competition-guide/en/walkthrough.mp4)
 
 
-# Submissions
 
-Once the participation begins, users can access the list of problems and start working on them. Each problem statement can be viewed by clicking on the respective problem in the task list. Users can then write their submissions in the Code Editor and submit them. The results of the submission will be displayed automatically in the "Submissions" section. Users can close this section by clicking on "Submissions" again.
+## Understand the verdict
 
-![inter](https://i.ibb.co/LRzLMN5/inter-en.png)
+| Verdict | What it means |
+| --- | --- |
+| Accepted | The submission passed the required tests. |
+| Compilation Error | The judge could not compile the submission. |
+| Wrong Answer | The program’s output did not match the expected result on at least one test. |
+| Time Limit Exceeded | The program exceeded the allowed execution time. |
+| Memory Limit Exceeded | The program exceeded the allowed memory. |
+| Runtime Error | The program stopped with an error while running. |
 
-Verdicts provided by the judge when submissions are evaluated include:
+## Scoring, results, and help
 
-- Compilation Error - means that your solution can't be compiled.
-- Wrong Answer - means that output is wrong.
-- Time Limit Exceeded - means that your solution passes time limit
-- Memory Limit Exceeded - means that your solution passes memory limit
-- Run time error - means that your solution broken during runtime.
-
-Users can also check or write their submissions in any other integrated development environment (IDE).
-
-# Scoring
-
-Competitions on CodeAny can be run with either ICPC (International Collegiate Programming Contest) scoring or IOI (International Olympiad in Informatics) scoring methodologies.
+CodeAny supports IOI-style scoring (which may award partial points) and ICPC-style scoring. The event’s rules specify how attempts count, when standings are visible, and where to find any editorials. If you need help, use the organizer’s announced support channel or email [support@codeany.org](mailto:support@codeany.org).

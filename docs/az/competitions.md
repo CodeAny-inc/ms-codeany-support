@@ -1,34 +1,53 @@
-# Yarışmaya qoşulmaq
+# Yarışmalar
 
-CodeAny platformasına yarışmalara giriş üçün istifadəçilər [bu keçid ilə](https://codeany.org/az/competitions/) yarışmalar səhifəsinə keçid edə bilərlər və ya yarışmanın öz linki varsa, doğrudan giriş edə bilərlər. Yarışma səhifəsinə keçid etdikdən sonra, istifadəçilər yarışmaya qoşulmaq üçün "Qeydiyyat" düyməsini basmalıdırlar.
+## Qeydiyyatdan keçin
 
-![reg](https://i.ibb.co/tpsgp40/reg-az.png)
+[Yarışmalar](https://codeany.org/az/competitions/) səhifəsindən yarışmanı açın və ya təşkilatçının göndərdiyi birbaşa keçiddən istifadə edin. Başlama vaxtını, saat qurşağını, yarışmanın müddətini və qiymətləndirmə qaydasını yoxlayın.
 
-# İştirak
+Yarışmanın icmal səhifəsində hesabınıza daxil olun. Hesabınız yoxdursa, [hesab yaradın](https://codeany.org/az/users/register). Yarışma səhifəsinə qayıdın və tələb olunursa, qeydiyyatdan keçin. Hesaba daxil olmaq, yarışmaya qeydiyyatdan keçmək və iştiraka başlamaq ayrı addımlardır.
 
-Qeydiyyatdan sonra iştirakçılar yarışmanın başlamasını gözləməlidirlər. Yarışmanın başlama variantları iki əsas mövcuddur:
+<img src="/assets/competition-guide/az/register.jpg" alt="Yarışmanın icmal səhifəsində Qeydiyyat düyməsi" loading="lazy" style="max-width:100%;height:auto;">
 
-1. **Eyni zamanda başlanma:** Bütün iştirakçılar eyni anda yarışmaya başlayırlar.
-2. **Açıq interval:** Yarışma bir neçə gün və ya saat boyunca açıq olur və istifadəçilər istədikləri vaxtda iştirak edə bilərlər. Lakin, istifadəçi yarışmanın bitməsindən az bir müddət qalıb iştirak edirsə, burada x - iştirak müddəti, yarışma bütün istifadəçilər üçün eyni anda bağlanacaqdır.
+## İştiraka başlayın və həll göndərin
 
-Yarışmanın **formatı** hər zaman **yarışmanın başlamasından əvvəl** elan olunur!
+Bəzi yarışmalar hamı üçün eyni vaxtda başlayır. Digərlərində göstərilən vaxt aralığında başlaya bilərsiniz. Sizə verilən vaxtı və ən gec bitmə saatını yarışmanın qaydalarından öyrənin.
 
-# Həllərin göndərilməsi
+1. İştirak açıldıqda yarışmaya başlamaq üçün səhifədəki düymədən istifadə edin.
+2. Tapşırığı seçin, şərti, məhdudiyyətləri və nümunələri oxuyun.
+3. Redaktorun alətlər panelində icazə verilən proqramlaşdırma dilini seçin və həllinizi yazın.
+4. İcra düyməsi varsa, proqramı seçdiyiniz giriş verilənləri ilə yoxlaya bilərsiniz. **Həlli göndər** düyməsi həlli qiymətləndirmə sisteminə göndərir. Sadəcə icra nəticəyə bal əlavə etmir.
+5. Göndərişlərin tarixçəsində nəticəyə, göstərildiyi hallarda isə bala və test təfərrüatlarına baxın. Yoxlama davam edirsə, nəticə hələ hazır deyil.
 
-İştirak başladıqdan sonra istifadəçilər tapşırıqların siyahısına daxil ola və onların üzərində işləməyə başlaya bilərlər. Hər bir tapşırıq şərti tapşırıq siyahısında müvafiq tapşırığın üzərinə klikləməklə baxıla bilər. İstifadəçilər öz həllərini Kod Redaktorunda yazıb təqdim edə bilərlər. Təqdimatın nəticələri avtomatik olaraq "Həlllər" bölməsində göstəriləcək. İstifadəçilər yenidən "Həlllər" üzərinə klikləməklə bu bölməni bağlaya bilərlər.
+<img src="/assets/competition-guide/az/language.jpg" alt="Açıq demoda proqramlaşdırma dili seçimi" loading="lazy" style="max-width:100%;height:auto;">
 
-![inter](https://i.ibb.co/SQw5kFn/int-az.png)
+<img src="/assets/competition-guide/az/submit.jpg" alt="Açıq demoda göndərişin təsdiqlənməsi" loading="lazy" style="max-width:100%;height:auto;">
 
-Göndərilmə zamanı sistem tərəfindən verilən verdictlər:
+<img src="/assets/competition-guide/az/verdict.jpg" alt="Açıq demoda qəbul edilmiş həllin nəticəsi" loading="lazy" style="max-width:100%;height:auto;">
 
-- Kompilyasiya xətası - Sizin həlliniz kompilyasiya edilə bilməz.
-- Yanlış cavab - Çıxış yanlışdır.
-- İcra vaxtını keçmək - Həllinizin icrası icra vaxtı limitini aşır.
-- Yaddaş limitini keçmək - Həlliniz yaddaş limitini aşır.
-- İcra xətası - Həlliniz icra zamanı dayandırılır.
+## Videobələdçiyə baxın
 
-İstifadəçilər həmçinin digər inteqrasiya olunmuş tənzimləmə mühitlərində (IDE) həllləri  yazaraq yoxlaya bilərlər və sonra CodeAny-ə göndərəcəklər.
+Qeydiyyat şəkli real yarışmadandır. Redaktor və nəticələr CodeAny-nin açıq demosundandır: demo dəyişdirilən kodu yoxlamır, nümunə göndərişin əvvəlcədən yazılmış nəticəsini göstərir.
 
-# Qiymətləndirmə
+<video controls playsinline preload="metadata" style="max-width:100%;height:auto;" poster="/assets/competition-guide/az/register.jpg" aria-label="Videobələdçiyə baxın">
+  <source src="/assets/competition-guide/az/walkthrough.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/competition-guide/az/walkthrough.vtt" srclang="az" label="Azərbaycan dili">
+</video>
 
-CodeAny yarışmaları ICPC (Beynəlxalq Tələbə Komanda Yarışması) və ya IOI (Beynəlxalq İnformasiya Yarışması) qiymətləndirmə metodologiyaları ilə təşkil oluna bilər.
+[Azərbaycanca videobələdçini endirin (MP4)](/assets/competition-guide/az/walkthrough.mp4)
+
+
+
+## Yoxlamanın nəticələri
+
+| Nəticə | Mənası |
+| --- | --- |
+| Qəbul edildi | Həll tələb olunan testlərdən keçdi. |
+| Kompilyasiya xətası | Sistem göndərilən kodu kompilyasiya edə bilmədi. |
+| Yanlış cavab | Ən azı bir testdə proqramın çıxışı gözlənilən nəticəyə uyğun gəlmədi. |
+| Vaxt limiti aşıldı | Proqram ayrılmış icra vaxtını aşdı. |
+| Yaddaş limiti aşıldı | Proqram icazə verilən yaddaş həcmini aşdı. |
+| İcra xətası | Proqram icra zamanı xəta ilə dayandı. |
+
+## Qiymətləndirmə, nəticələr və dəstək
+
+CodeAny IOI (qismən bal verilə bilər) və ICPC qiymətləndirmə formatlarını dəstəkləyir. Hansı cəhdlərin nəzərə alındığını, nəticə cədvəlinin nə vaxt açıldığını və tapşırıq izahlarının harada yayımlandığını yarışmanın qaydalarından öyrənin. Kömək üçün təşkilatçının elan etdiyi kanala və ya [support@codeany.org](mailto:support@codeany.org) ünvanına yazın.
