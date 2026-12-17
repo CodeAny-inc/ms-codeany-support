@@ -6,6 +6,8 @@
 
 В обзоре соревнования войдите в аккаунт. Если аккаунта нет, [создайте его](https://codeany.org/ru/users/register). Вернитесь на страницу события и зарегистрируйтесь, если это требуется. Вход в аккаунт, регистрация на соревнование и начало участия — разные действия.
 
+<img src="/assets/competition-guide/ru/register.jpg" alt="Кнопка «Зарегистрироваться» в обзоре соревнования" loading="lazy" style="max-width:100%;height:auto;">
+
 ## Начните участие и отправьте решение
 
 Одни соревнования начинаются для всех в одно время. В других можно начать в пределах заданного окна. Проверьте в правилах, сколько времени вам отводится и когда участие заканчивается.
@@ -15,6 +17,25 @@
 3. Выберите разрешённый язык на панели редактора и напишите решение.
 4. Если доступна кнопка **«Запустить»**, можно проверить программу на своих входных данных. Чтобы решение оценили, нажмите **«Отправить»**. Пробный запуск не считается отправкой на оценку.
 5. В истории отправок проверьте вердикт, а если они доступны, баллы и результаты тестов. Если решение ещё в очереди или проверяется, окончательного результата пока нет.
+
+<img src="/assets/competition-guide/ru/language.jpg" alt="Выбор языка программирования в публичном демо" loading="lazy" style="max-width:100%;height:auto;">
+
+<img src="/assets/competition-guide/ru/submit.jpg" alt="Подтверждение отправки в публичном демо" loading="lazy" style="max-width:100%;height:auto;">
+
+<img src="/assets/competition-guide/ru/verdict.jpg" alt="Вердикт «Принято» в публичном демо" loading="lazy" style="max-width:100%;height:auto;">
+
+## Посмотрите видеоинструкцию
+
+На снимке регистрации показано настоящее соревнование. Редактор и вердикт сняты в публичном демо CodeAny: оно воспроизводит результат примера, а не проверяет изменённый код.
+
+<video controls playsinline preload="metadata" style="max-width:100%;height:auto;" poster="/assets/competition-guide/ru/register.jpg" aria-label="Посмотрите видеоинструкцию">
+  <source src="/assets/competition-guide/ru/walkthrough.mp4" type="video/mp4">
+  <track kind="captions" src="/assets/competition-guide/ru/walkthrough.vtt" srclang="ru" label="Русский язык">
+</video>
+
+[Скачать видеоинструкцию на русском (MP4)](/assets/competition-guide/ru/walkthrough.mp4)
+
+
 
 ## Что означает вердикт
 
